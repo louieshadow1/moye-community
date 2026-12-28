@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+.env*
+*.sdr/
+*.epub
+*.mobi
+*.azw*
+*.pdf
+*.sqlite*
+settings/
+backups/
+.DS_Store
+Thumbs.db

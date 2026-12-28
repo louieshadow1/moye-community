@@ -93,6 +93,8 @@ The original preset pairs your current read with four New Books slots. Its file 
 
 ## 兼容性与参与 · Compatibility and feedback
 
+[在 SimpleUI 社区交流布局 · Discuss these layouts in SimpleUI Show and tell](https://github.com/doctorhetfield-cmd/simpleui.koplugin/discussions/727)
+
 使用 KOReader v2026.07.1 与 SimpleUI 3.2.0、3.2.1 的原版模块，四款预设已通过内存中的导入、重复命名、分行、切换和还原测试。**真机和完整模拟器尚未验证。**
 
 想参与测试，可以用九本匿名样书试试「藏书」第二页，再旋转屏幕，核对点开的书是否和封面对应。请在[设备反馈](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md)里写明主题、机型和版本，隐去个人书目、账号、设备标识和备份。

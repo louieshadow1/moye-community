@@ -1,5 +1,7 @@
 # 墨页主题馆　Moye&nbsp;Gallery
 
+主页预设由 **Louie** 设计　·　Home screen presets designed by **[Louie](https://github.com/louieshadow1)**
+
 **[下载四款合集 / Download ZIP](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.3.0-preview/dist/Moye-Gallery-v0.3.0-preview-MITNC-1.0.zip)**　·　[安装与还原](gallery/README.md#中文)　·　[English guide](gallery/README.md#english)　·　[反馈 / Feedback](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md)
 
 [![墨页主题馆 · Moye Gallery · 三款 SimpleUI 主页设计示意 / Three new home screen designs](docs/images/moye-gallery.jpg)](docs/images/moye-gallery.jpg)

@@ -93,7 +93,8 @@ The original preset pairs your current read with four New Books slots. Its file 
 
 ## 兼容性与参与 · Compatibility and feedback
 
-[在 SimpleUI 社区交流布局 · Discuss these layouts in SimpleUI Show and tell](https://github.com/doctorhetfield-cmd/simpleui.koplugin/discussions/727)
+- [KOReader · 留白的小屏显示与续读 / Long titles and resuming a book in Stillness](https://github.com/koreader/koreader/discussions/16653)
+- [SimpleUI · 藏书的翻页与旋转 / Paging and rotation in Stacks](https://github.com/doctorhetfield-cmd/simpleui.koplugin/discussions/727)
 
 使用 KOReader v2026.07.1 与 SimpleUI 3.2.0、3.2.1 的原版模块，四款预设已通过内存中的导入、重复命名、分行、切换和还原测试。**真机和完整模拟器尚未验证。**
 

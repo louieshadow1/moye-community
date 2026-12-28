@@ -1,34 +1,49 @@
 # 墨页 · 书房　Moye for SimpleUI
 
-**v0.2.0-preview**　·　[下载预设包 / Download ZIP](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.2.0-preview/dist/Moye-Home-Preset-v0.2.0-preview-MITNC-1.0.zip)　·　[安装与还原 / Guide](GUIDE.md)　·　[反馈 / Report a test](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md)
+**[下载预设 / Download ZIP](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.2.0-preview/dist/Moye-Home-Preset-v0.2.0-preview-MITNC-1.0.zip)**　·　[v0.2.0-preview](https://github.com/louieshadow1/moye-community/releases/tag/v0.2.0-preview)　·　[安装与还原](GUIDE.md#中文)　·　[English guide](GUIDE.md#english)　·　[反馈 / Feedback](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md)
 
-给使用 KOReader 和原版 SimpleUI 的 Kindle 读者。把首页留给正在读的书和最近加入的四本新书。关书回到首页，下一次打开阅读器时可以接着读。
+![墨页 · 书房，主页上方显示在读书籍和进度，下方一排四本新书 / Moye home screen with reading progress above four new book covers](docs/images/moye-social.png)
 
-| 主页布局 · Layout | 预设内容 · Settings |
-| --- | --- |
-| 上方 · Currently Reading | 封面、书名、作者、进度条 / Cover, title, author and progress |
-| 下方 · New Books | 一行四个封面位 / One row of four cover slots |
+*布局示意，书目与进度均为虚构。 / Design preview with sample books and progress.*
 
-This single-file preset uses the home screen modules included in SimpleUI. Closing a book returns you to Home. The download contains a readable [Lua table](moye_sui_hs.lua), a bilingual guide and the [license](LICENSE). No installer or plugin replacement is required.
+**上次读到哪儿了？** 关书回到首页，封面旁就是阅读进度。想换本书读，下面一排留给最近加入的四本新书。
 
-## 先保存，再试用 · Try it safely
+如果你在 Kindle 上使用 KOReader 和原版 SimpleUI，导入[一个 Lua 文件](moye_sui_hs.lua)就能试用这套主页布局，无需替换插件。
 
-1. **另存当前布局**。确认 KOReader 已启用 CoverBrowser 和原版 SimpleUI。应用预设可能清除旧壁纸设置。
-2. 下载 ZIP，核对下方摘要，解压并查看 `moye_sui_hs.lua`。退出 KOReader。只把这个文件原名放进 KOReader 目录下的 `settings/simpleui/sui_presets/sui_presets_import/`。
-3. 重启 KOReader，进入「主页预设」导入，再选中刚导入的「墨页 · 书房」应用。若不合适，重新应用先前保存的布局。
+Moye is a single-file home screen preset for Kindle readers using KOReader with stock SimpleUI. Close a book to return Home. See your current read and progress at the top, with four slots for new arrivals below.
 
-**Save your layout first.** Enable CoverBrowser and stock SimpleUI. Verify the ZIP and review the Lua file before importing it. KOReader executes Lua files. Follow the [English instructions](GUIDE.md#english) to import and apply the new preset. Applying it can clear your wallpaper. Reapply your saved preset to restore your layout.
+## 试用与还原 · Try it safely
 
-## 已验证到哪一步 · Compatibility
+1. **先另存当前布局。** 确认已启用 CoverBrowser 和原版 SimpleUI。应用预设可能清除旧壁纸设置。
+2. [下载预设包](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.2.0-preview/dist/Moye-Home-Preset-v0.2.0-preview-MITNC-1.0.zip)并核对下方的 SHA-256。解压后用文本编辑器查看 `moye_sui_hs.lua`。KOReader 会执行 Lua 文件，只导入可信的副本。
+3. 退出 KOReader。保留文件名，只复制这一个文件到 KOReader 目录下的 `settings/simpleui/sui_presets/sui_presets_import/`。
+4. 安全弹出设备，重启 KOReader。在「主页预设」中选择「导入预设」，再选中刚导入的「墨页 · 书房」应用。要撤回，重新应用先前保存的布局。
 
-| KOReader | SimpleUI | 离线导入、应用与还原 / In-memory replay | 真机和完整模拟器 / Device or full emulator |
-| --- | --- | --- | --- |
-| v2026.07.1 | 3.2.0 | 通过 / Passed | 待测 / Untested |
-| v2026.07.1 | 3.2.1 | 通过 / Passed | 待测 / Untested |
+**Save your layout first.** Enable CoverBrowser and stock SimpleUI. Verify the ZIP and inspect the Lua file before importing it. KOReader executes Lua files. Follow the [English instructions](GUIDE.md#english) to import and apply the preset. Applying it can clear your wallpaper. Reapply your saved preset to restore your layout.
 
-验证使用[对应版本的上游模块](GUIDE.md#文件核对与来源)，文件目录和设置存储由测试模拟。想参与验证，可以用样书试一次横竖屏切换，记录触控位置和恢复结果。[测试步骤与贡献说明](CONTRIBUTING.md)
+## 兼容性与反馈 · Compatibility
 
-The replay uses the tagged upstream import code with simulated files and settings. It cannot verify rendering or touch targets. [Share a device result](CONTRIBUTING.md) in English or Chinese using sample books. Leave personal data and backups off GitHub.
+[**v0.2.0-preview**](https://github.com/louieshadow1/moye-community/releases/tag/v0.2.0-preview) · KOReader v2026.07.1 · SimpleUI 3.2.0 / 3.2.1
+
+两个版本均已通过离线导入、应用和还原测试。测试使用[对应版本的上游模块](GUIDE.md#文件核对与来源)，模拟文件目录和设置存储。**真机和完整模拟器仍待验证。**
+
+试用时可以切换一次横竖屏，分别点开新书栏首尾两本样书，看看触控位置是否跟着封面移动。欢迎按[试用步骤](CONTRIBUTING.md)记录机型、软件版本和还原结果。请勿上传个人书目或备份。
+
+Both SimpleUI versions passed import, apply and restore tests with simulated files and settings. **Physical devices and full emulators are untested.** Try rotating the screen with sample books and checking the first and last covers. [Report a test](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md) in English or Chinese without personal data.
+
+## 主页一览 · Layout preview
+
+<p align="center">
+  <a href="docs/images/moye-poster.jpg"><img src="docs/images/moye-poster.jpg" width="380" alt="墨页竖版海报，阅读器上方为示例书《雾港》，下方排列四本新书 / Moye poster showing a sample title and four new arrivals"></a>
+</p>
+
+<p align="center">
+  <a href="docs/images/moye-poster.jpg">竖版海报 / Poster</a> · <a href="docs/images/moye-social.png">横版分享图 / Share card</a>
+</p>
+
+两图均为 AI 辅助制作的布局示意。书封仅为示例，实际显示取决于设备、字体和书库。
+
+Both images are AI-assisted illustrations. The sample covers are for display only. Your device, fonts and library determine the actual appearance.
 
 ## 核对下载 · Verify your download
 

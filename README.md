@@ -1,70 +1,106 @@
-# 墨页 · 书房　Moye for SimpleUI
+# 墨页主题馆　Moye&nbsp;Gallery
 
-**[下载预设 / Download ZIP](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.2.0-preview/dist/Moye-Home-Preset-v0.2.0-preview-MITNC-1.0.zip)**　·　[v0.2.0-preview](https://github.com/louieshadow1/moye-community/releases/tag/v0.2.0-preview)　·　[安装与还原](GUIDE.md#中文)　·　[English guide](GUIDE.md#english)　·　[反馈 / Feedback](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md)
+**[下载四款合集 / Download ZIP](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.3.0-preview/dist/Moye-Gallery-v0.3.0-preview-MITNC-1.0.zip)**　·　[安装与还原](gallery/README.md#中文)　·　[English guide](gallery/README.md#english)　·　[反馈 / Feedback](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md)
 
-![墨页 · 书房，主页上方显示在读书籍和进度，下方一排四本新书 / Moye home screen with reading progress above four new book covers](docs/images/moye-social.png)
+[![墨页主题馆 · Moye Gallery · 三款 SimpleUI 主页设计示意 / Three new home screen designs](docs/images/moye-gallery.jpg)](docs/images/moye-gallery.jpg)
 
-*布局示意，书目与进度均为虚构。 / Design preview with sample books and progress.*
+**v0.3.0-preview**　为 Kindle 上的 KOReader 和原版 SimpleUI 设计。请启用 CoverBrowser，另存当前主页。应用预设可能清空壁纸。
 
-**上次读到哪儿了？** 关书回到首页，封面旁就是阅读进度。想换本书读，下面一排留给最近加入的四本新书。
+Four home screens for KOReader with CoverBrowser and stock SimpleUI. Save your layout first. Applying a preset can clear your wallpaper.
 
-如果你在 Kindle 上使用 KOReader 和原版 SimpleUI，导入[一个 Lua 文件](moye_sui_hs.lua)就能试用这套主页布局，无需替换插件。
+[留白 · Stillness](#stillness)　·　[藏书 · Stacks](#stacks)<br>
+[日和 · Daybreak](#daybreak)　·　[书房 · Study](#study)
 
-Moye is a single-file home screen preset for Kindle readers using KOReader with stock SimpleUI. Close a book to return Home. See your current read and progress at the top, with four slots for new arrivals below.
+*AI 辅助制作的竖屏示意图，示例书籍与封面不随包提供。仅通过离线测试，真机和完整模拟器待验证。 / AI-assisted portrait mockups. Sample books and covers are excluded. In-memory tests only.*
 
-## 试用与还原 · Try it safely
+<a name="stillness"></a>
 
-1. **先另存当前布局。** 确认已启用 CoverBrowser 和原版 SimpleUI。应用预设可能清除旧壁纸设置。
-2. [下载预设包](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.2.0-preview/dist/Moye-Home-Preset-v0.2.0-preview-MITNC-1.0.zip)并核对下方的 SHA-256。解压后用文本编辑器查看 `moye_sui_hs.lua`。KOReader 会执行 Lua 文件，只导入可信的副本。
-3. 退出 KOReader。保留文件名，只复制这一个文件到 KOReader 目录下的 `settings/simpleui/sui_presets/sui_presets_import/`。
-4. 安全弹出设备，重启 KOReader。在「主页预设」中选择「导入预设」，再选中刚导入的「墨页 · 书房」应用。要撤回，重新应用先前保存的布局。
+[![墨页 01 留白。左侧放大在读封面，右侧显示书名、作者及阅读进度。Stillness, one book with author and progress.](docs/images/liubai.jpg)](docs/images/liubai.jpg)
 
-**Save your layout first.** Enable CoverBrowser and stock SimpleUI. Verify the ZIP and inspect the Lua file before importing it. KOReader executes Lua files. Follow the [English instructions](GUIDE.md#english) to import and apply the preset. Applying it can clear your wallpaper. Reapply your saved preset to restore your layout.
+## 01　留白 · Stillness
 
-## 兼容性与反馈 · Compatibility
+**专心读完手上这一本。** 放大封面和书名，保留作者与进度条，隐藏栏目标题。<br>
+Focus on one book, with its cover, title, author and reading progress.
 
-[**v0.2.0-preview**](https://github.com/louieshadow1/moye-community/releases/tag/v0.2.0-preview) · KOReader v2026.07.1 · SimpleUI 3.2.0 / 3.2.1
+[下载留白 / Download Lua](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.3.0-preview/gallery/moye_liubai_sui_hs.lua)　·　[查看源码 / Source](gallery/moye_liubai_sui_hs.lua)
 
-两个版本均已通过离线导入、应用和还原测试。测试使用[对应版本的上游模块](GUIDE.md#文件核对与来源)，模拟文件目录和设置存储。**真机和完整模拟器仍待验证。**
+<a name="stacks"></a>
 
-试用时可以切换一次横竖屏，分别点开新书栏首尾两本样书，看看触控位置是否跟着封面移动。欢迎按[试用步骤](CONTRIBUTING.md)记录机型、软件版本和还原结果。请勿上传个人书目或备份。
+[![墨页 02 藏书。四列两行，共八个书封位。Stacks, a four-column library with two rows of covers.](docs/images/cangshu.jpg)](docs/images/cangshu.jpg)
 
-Both SimpleUI versions passed import, apply and restore tests with simulated files and settings. **Physical devices and full emulators are untested.** Try rotating the screen with sample books and checking the first and last covers. [Report a test](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md) in English or Chinese without personal data.
+## 02　藏书 · Stacks
 
-## 主页一览 · Layout preview
+**想读哪本，就从封面挑。** 按书名排列 KOReader 主目录里的书，每页四列两行。超过八本时，在封面区域左右滑动翻页。<br>
+Browse by title, up to eight covers per page. Swipe across the grid to turn the page.
 
-<p align="center">
-  <a href="docs/images/moye-poster.jpg"><img src="docs/images/moye-poster.jpg" width="380" alt="墨页竖版海报，阅读器上方为示例书《雾港》，下方排列四本新书 / Moye poster showing a sample title and four new arrivals"></a>
-</p>
+[下载藏书 / Download Lua](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.3.0-preview/gallery/moye_cangshu_sui_hs.lua)　·　[查看源码 / Source](gallery/moye_cangshu_sui_hs.lua)
 
-<p align="center">
-  <a href="docs/images/moye-poster.jpg">竖版海报 / Poster</a> · <a href="docs/images/moye-social.png">横版分享图 / Share card</a>
-</p>
+<a name="daybreak"></a>
 
-两图均为 AI 辅助制作的布局示意。书封仅为示例，实际显示取决于设备、字体和书库。
+[![墨页 03 日和。数字时钟和日期下方是小封面、书名与进度。Daybreak, a digital clock and date above the current book.](docs/images/rihe.jpg)](docs/images/rihe.jpg)
 
-Both images are AI-assisted illustrations. The sample covers are for display only. Your device, fonts and library determine the actual appearance.
+## 03　日和 · Daybreak
 
-## 核对下载 · Verify your download
+**看一眼时间，接着读。** 竖屏时，时钟和日期在上，小封面、书名和进度在下。横屏时两个模块分列。<br>
+In portrait, the clock and date sit above your current read. Landscape uses two columns.
 
-`Moye-Home-Preset-v0.2.0-preview-MITNC-1.0.zip` · SHA-256
+[下载日和 / Download Lua](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.3.0-preview/gallery/moye_rihe_sui_hs.lua)　·　[查看源码 / Source](gallery/moye_rihe_sui_hs.lua)
+
+<a name="study"></a>
+
+## 原作　书房 · Study
+
+在读书籍下方留出四个新书位。沿用 v0.2.0-preview 的原文件，已收入合集。<br>
+The original preset pairs your current read with four New Books slots. Its file is unchanged.
+
+[下载书房 / Download Lua](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.3.0-preview/moye_sui_hs.lua)　·　[查看源码 / Source](moye_sui_hs.lua)　·　[旧版下载与说明 / Original release](https://github.com/louieshadow1/moye-community/releases/tag/v0.2.0-preview)
+
+<details>
+<summary>书房展示图与竖版海报 · Study artwork</summary>
+
+[![书房原版布局示意 / Original Study layout](docs/images/moye-social.png)](docs/images/moye-social.png)
+
+[打开竖版海报 / View the poster](docs/images/moye-poster.jpg)　·　[原版指南 / Original guide](GUIDE.md)
+
+</details>
+
+## 安装与还原 · Install and restore
+
+单文件链接可能直接显示源码。也可以下载合集，只复制喜欢的 Lua。 / If a Lua link opens as text, use the ZIP and copy only your favorites.
+
+1. **另存当前主页。** 核对[单文件摘要](gallery/README.md#sha-256)或下方的合集摘要。KOReader 会执行 Lua，请先用文本编辑器检查，仅导入可信文件。
+2. 退出 KOReader。解压后，把选中的 `*_sui_hs.lua` 文件直接放到 KOReader 目录下的 `settings/simpleui/sui_presets/sui_presets_import/`。保留文件名，不要嵌套文件夹。
+3. 安全弹出设备，重启 KOReader。进入「主页预设」→「导入预设」，逐个导入，再选中实际导入的名称应用。重名时看清编号。
+4. 要撤回，重新应用另存的旧主页。只删除 Lua 文件无法还原已应用的设置。[排查导入、书库和旧版列宽](gallery/README.md#找不到文件或书封)
+
+**Save your current preset.** Verify your download and inspect the Lua files before importing. Quit KOReader, copy the selected files directly into the folder above, eject and restart. Import each file, then select its name to apply. Reapply your saved preset to restore. [Full instructions](gallery/README.md#english)
+
+### 核对合集 · Verify the ZIP
+
+`Moye-Gallery-v0.3.0-preview-MITNC-1.0.zip` · SHA-256
 
 ```text
-c8d21d74d396a30218151684cf674b508427e55cee92035a4b1e5a14ccc16f69
+75143f0f7f52c1510af95ec1f358c267f7f3429303c103e58f5a662ac2649d1d
 ```
 
-在下载目录运行一条适合你系统的命令，逐字核对上方摘要。If the digest differs, stop before importing.
+- PowerShell　`Get-FileHash -Algorithm SHA256 ./Moye-Gallery-v0.3.0-preview-MITNC-1.0.zip`
+- Linux　`sha256sum Moye-Gallery-v0.3.0-preview-MITNC-1.0.zip`
+- macOS　`shasum -a 256 Moye-Gallery-v0.3.0-preview-MITNC-1.0.zip`
 
-- PowerShell　`Get-FileHash -Algorithm SHA256 ./Moye-Home-Preset-v0.2.0-preview-MITNC-1.0.zip`
-- Linux　`sha256sum Moye-Home-Preset-v0.2.0-preview-MITNC-1.0.zip`
-- macOS　`shasum -a 256 Moye-Home-Preset-v0.2.0-preview-MITNC-1.0.zip`
+[全部摘要 / SHA256SUMS](SHA256SUMS)　·　[版本源码 / Tagged source](https://github.com/louieshadow1/moye-community/tree/v0.3.0-preview)
 
-[校验清单 / SHA256SUMS](SHA256SUMS)　·　[单文件下载 / Raw Lua](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.2.0-preview/moye_sui_hs.lua)　·　[单文件摘要 / Lua digest](GUIDE.md#文件核对与来源)
+## 兼容性与参与 · Compatibility and feedback
+
+使用 KOReader v2026.07.1 与 SimpleUI 3.2.0、3.2.1 的原版模块，四款预设已通过内存中的导入、重复命名、分行、切换和还原测试。**真机和完整模拟器尚未验证。**
+
+想参与测试，可以用九本匿名样书试试「藏书」第二页，再旋转屏幕，核对点开的书是否和封面对应。请在[设备反馈](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md)里写明主题、机型和版本，隐去个人书目、账号、设备标识和备份。
+
+All four presets passed in-memory checks with those upstream modules and simulated storage. Rendering, touch and persistence still need a device or full emulator. Try an orientation change with sample books and tell us which cover opened. [Test checklist and contribution guide](CONTRIBUTING.md)
 
 ## 许可与致谢 · License and credits
 
-© 2026 louieshadow1 · [MIT + NO CLAUDE 1.0](LICENSE) · Source-available · `LicenseRef-MITNC-1.0`
+© 2026 louieshadow1　·　[MIT + NO CLAUDE 1.0](LICENSE)　·　Source-available　·　`LicenseRef-MITNC-1.0`
 
-独立社区预设，感谢 [KOReader](https://github.com/koreader/koreader) 和 [SimpleUI](https://github.com/doctorhetfield-cmd/simpleui.koplugin) 的开发者。再分发请保留完整许可和文件头，特别留意第 2 条的适用范围。
+感谢 [KOReader](https://github.com/koreader/koreader) 和 [SimpleUI](https://github.com/doctorhetfield-cmd/simpleui.koplugin) 的开发者。墨页是独立的社区预设。再分发请保留许可和文件头，留意第 2 条。
 
-This independent project is distributed under [MITNC-1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE), which includes exclusions in section 2. Keep the full license and Lua notice when redistributing. KOReader and SimpleUI retain their own licenses. Created with Codex assistance.
+Independent presets created with Codex assistance. Keep the full license and Lua notices when redistributing. Section 2 of [MITNC-1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE) includes exclusions. KOReader and SimpleUI retain their own licenses.

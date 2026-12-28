@@ -7,7 +7,7 @@ title: "[Moye] "
 <!-- 公开内容。请用样书，删去个人书目、序列号、账号、路径与日志。 -->
 <!-- Public report. Use dummy books. Omit personal data, serials, paths and logs. -->
 
-- 预设标签 / Preset tag
+- 主题名称与版本 / Theme and tag (留白 Stillness, 藏书 Stacks, 日和 Daybreak, 书房 Study)
 - 设备型号或完整模拟器 / Model or full emulator
 - KOReader / SimpleUI versions
 - 屏幕方向和旋转方式 / Orientation and how you rotated
@@ -19,6 +19,8 @@ title: "[Moye] "
 2.
 
 ### 预期与实际 / Expected and observed
+
+<!-- 可用编号报告点选的封面及打开的样书。 / Identify covers and opened samples by number. -->
 
 ### 切回旧预设的结果 / Restoring your saved preset
 

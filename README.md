@@ -1,8 +1,15 @@
-# 墨页主题馆　Moye&nbsp;Gallery
+<h1 align="center">墨页主题馆<br><sub>Moye&nbsp;Gallery</sub></h1>
 
-主页预设由 **Louie** 设计　·　Home screen presets designed by **[Louie](https://github.com/louieshadow1)**
+<p align="center">
+  <strong>Louie 为 Kindle 设计的四款阅读主页。</strong><br>
+  Four home screens for KOReader and SimpleUI, designed by <a href="https://github.com/louieshadow1">Louie</a>.
+</p>
 
-**[下载四款合集 / Download ZIP](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.3.0-preview/dist/Moye-Gallery-v0.3.0-preview-MITNC-1.0.zip)**　·　[安装与还原](gallery/README.md#中文)　·　[English guide](gallery/README.md#english)　·　[反馈 / Feedback](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md)
+<div align="center">
+
+**[下载 ZIP](https://raw.githubusercontent.com/louieshadow1/moye-community/v0.3.0-preview/dist/Moye-Gallery-v0.3.0-preview-MITNC-1.0.zip)** · [安装与还原](gallery/README.md#中文) · [English](gallery/README.md#english) · [Feedback](https://github.com/louieshadow1/moye-community/issues/new?template=feedback.md)
+
+</div>
 
 [![墨页主题馆 · Moye Gallery · 三款 SimpleUI 主页设计示意 / Three new home screen designs](docs/images/moye-gallery.jpg)](docs/images/moye-gallery.jpg)
 
